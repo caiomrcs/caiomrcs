@@ -1,60 +1,62 @@
 # Caio Marcos Lima Santos
 
-## 🎓 Formação
-- **Engenharia Elétrica** - UTFPR (2016-2025)
-  - Ênfase em: Sistemas Elétricos, Estatística, Processamento de Sinais
-- **Análise de Sistemas** - PUC-PR (2023-) (cursando)
-  - Ênfase em: Arquitetura de Software, Banco de Dados
-- **MBA Análise de Dados** - USP (cursando)
-  - Ênfase em: Machine Learning, Business Intelligence
+**Electrical Engineering | Data Science | Applied AI**  
+**Engenharia Elétrica | Ciência de Dados | IA Aplicada**
 
-## 💼 Experiência Relevante para Dados
+[English](#english) · [Português](#português)
 
-### Tribus Engenharia - Analista de Engenharia
-**Competências transferíveis para Ciência de Dados:**
-- Modelagem estatística para projetos PEE/ANEEL
-- Análise de dados de eficiência energética
-- Validação de resultados com métodos estatísticos
-- Criação de relatórios técnicos baseados em dados
+## English
 
-### Eletron Energia - Estagiário em Engenharia Elétrica
-**Competências em dados:**
-- Relatórios de M&V usando protocolo IPMVP
-- Regressão linear para cálculo de linha de base energética
-- Análise de correlação entre irradiação e geração FV
-- Tratamento de séries temporais de consumo
+Electrical engineer focused on statistical modeling, scientific computing, data analysis and automation.
 
-## 🛠️ Stack Tecnológico
+### Professional experience
 
-### Ciência de Dados
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+- **Tribus Engenharia — Engineering Analyst:** statistical modeling for energy efficiency projects, data analysis, validation and technical reporting.
+- **Eletron Energia — Electrical Engineering Intern:** measurement and verification (IPMVP), baseline regression, photovoltaic generation analysis and energy consumption time series.
 
-### Business Intelligence
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+### Education
 
-### Engenharia & Ferramentas
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+- Electrical Engineering — UTFPR (2016–2025).
+- Systems Analysis — PUC-PR (started 2023; current status to be confirmed).
+- MBA in Data Analysis — USP (current status to be confirmed).
 
-## 📊 Projetos em Destaque
+### Portfolio roadmap
 
+| Project | Focus | Status |
+|---|---|---|
+| Agent Engineering Lab | Multi-agent orchestration, isolated Git worktrees, MCP and evaluation | Initial priority — in development |
+| EEG Emotion Recognition | Signal processing and machine learning | Existing research repositories under review |
+| MacroLab Brasil | Macroeconomic data pipelines and forecasting | Planned |
+| ContaLab | Business process automation with synthetic data for public demos | Planned |
+| CaioShell | PowerShell tooling and automated tests | Private development; public edition planned |
+| Electrical Engineering Toolkit | Numerical methods and engineering calculations | Planned |
 
-## 📈 Estatísticas do GitHub
-[Inserir gráfico do GitHub Stats]
-[Inserir gráfico de linguagens mais usadas]
+### Technical stack
 
-## 🎯 Objetivo Profissional
-Busco oportunidades como **Cientista de Dados Jr**, **Engenheiro de Dados Jr** ou **Analista de Dados**, 
-onde possa aplicar minha base em engenharia elétrica e habilidades em análise de dados para 
-desenvolver soluções inteligentes e baseadas em dados.
+Python · pandas · scikit-learn · Jupyter · SQL · Power BI · Excel · PowerShell · Git · Docker · Linux
 
-## 📫 Contato
-- 📧 **Email:** caiomarcoslds@gmail.com
-- 🔗 **LinkedIn:** [linkedin.com/in/caio-marcos-santos](https://www.linkedin.com/in/caio-marcos-santos/)
-- 📍 **Localização:** Curitiba, Paraná, Brasil
+## Português
+
+Engenheiro eletricista com foco em modelagem estatística, computação científica, análise de dados e automação.
+
+### Experiência profissional
+
+- **Tribus Engenharia — Analista de Engenharia:** modelagem estatística para projetos de eficiência energética, análise de dados, validação e relatórios técnicos.
+- **Eletron Energia — Estagiário em Engenharia Elétrica:** medição e verificação (IPMVP), regressão para linhas de base, análise de geração fotovoltaica e séries temporais de consumo.
+
+### Formação
+
+- Engenharia Elétrica — UTFPR (2016–2025).
+- Análise de Sistemas — PUC-PR (início em 2023; situação atual a confirmar).
+- MBA em Análise de Dados — USP (situação atual a confirmar).
+
+### Projetos
+
+O primeiro projeto do portfólio será o **Agent Engineering Lab**, dedicado à orquestração de agentes, isolamento de tarefas, avaliação e desenvolvimento reproduzível. Os demais projetos estão relacionados no roteiro acima e serão publicados após revisão técnica, de autoria e de segurança.
+
+### Contato / Contact
+
+[LinkedIn](https://www.linkedin.com/in/caio-marcos-santos/)
+
+Open to opportunities in data science, data engineering, analytics and automation.  
+Aberto a oportunidades em ciência de dados, engenharia de dados, análise e automação.
